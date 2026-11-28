@@ -3,143 +3,202 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>North American Plow — Hands-Only VR Snow-Plowing Career Sim</title>
-<meta name="description" content="Run a snow plowing company in a rural Midwest town, by yourself or with friends. Sell and work seasonal contracts, buy better equipment, and hire new employees to work your routes. Coming to Meta Quest and PC in 2027.">
+<title>North American Plow — Run a snow plowing company.</title>
+<meta name="description" content="A VR snow plowing career sim set in a rural Midwest town. Run your routes against the clock, before the town wakes up. Coming 2027 to Meta Quest and PC.">
 <meta property="og:title" content="North American Plow">
-<meta property="og:description" content="Hands-only VR snow-plowing career sim. Clear the town before 7 AM.">
-<meta property="og:image" content="https://naplow.com/assets/art-dawn.jpg">
+<meta property="og:description" content="Run a snow plowing company in a rural Midwest town — against the clock, before the town wakes up. Coming 2027 to Meta Quest and PC.">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://naplow.com/">
-<link rel="icon" type="image/png" href="assets/badge.png">
+<meta name="theme-color" content="#0b1622">
+<link rel="icon" href="assets/badge.png">
 <style>
-:root{--navy:#0d1b2e;--navy2:#12263f;--ink:#f2f4f7;--mut:#aebdd0;--org:#f5a623;--line:#22344d}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--navy);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-a{color:var(--org)}
-.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:rgba(13,27,46,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
-.nav{display:flex;align-items:center;gap:26px;padding:10px 0}
-.nav img{height:44px;width:auto}
-.nav nav{margin-left:auto;display:flex;gap:22px}
-.nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
-.nav nav a:hover{color:var(--org)}
-.hero{position:relative;text-align:center;padding:64px 0 54px;background:linear-gradient(rgba(13,27,46,.55),rgba(13,27,46,.88) 78%,var(--navy)),url('assets/art-dawn.jpg') center 30%/cover no-repeat}
-.hero img.badge{width:min(520px,86vw);height:auto;filter:drop-shadow(0 6px 24px rgba(0,0,0,.55))}
-.hero h1{font-size:clamp(25px,4.6vw,42px);line-height:1.18;font-weight:800;margin:20px auto 10px;max-width:840px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
-.hero p.sub{color:#dbe4f0;font-size:clamp(16px,2.4vw,20px);max-width:700px;margin:0 auto;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-.cta{margin:26px auto 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--org);color:#141414;font-weight:800;text-decoration:none;padding:13px 26px;border-radius:10px;border:0;font-size:16px;cursor:pointer}
-.btn.ghost{background:rgba(13,27,46,.65);color:var(--ink);border:1px solid var(--line)}
-section{padding:52px 0 6px}
-h2{font-size:clamp(22px,3.4vw,30px);margin-bottom:12px}
-p.lede{color:var(--mut);max-width:760px;font-size:17px}
-.video{max-width:900px;margin:22px auto 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000}
-video{width:100%;display:block}
-.split{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;margin-top:8px}
-.split img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
-@media(max-width:760px){.split{grid-template-columns:1fr}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:22px}
-.card{background:var(--navy2);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card h3{margin-bottom:8px;font-size:18px}
-.card p{color:var(--mut);font-size:15px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:22px}
-.shots img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
-.shots figcaption{color:var(--mut);font-size:13px;margin-top:6px}
-.signup{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:28px;margin-top:22px;text-align:center}
-.signup form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.signup input[type=email]{padding:13px 16px;border-radius:10px;border:1px solid var(--line);background:var(--navy);color:var(--ink);font-size:16px;min-width:min(340px,80vw)}
-.ok{color:#7dd87d;font-weight:700;margin-top:12px}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 40px;color:var(--mut);font-size:14px}
-footer .wrap{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
-footer nav{margin-left:auto;display:flex;gap:18px}
-footer a{color:var(--mut)}
+  :root{
+    --navy:#0b1622; --navy2:#0e1e30; --ink:#e8eef4; --muted:#9db2c3;
+    --orange:#ff7a1a; --orange2:#ffa04d; --line:rgba(157,178,195,.18);
+    --card:#101f31;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--navy);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  a{color:var(--orange2)}
+  .hero{position:relative;text-align:center;padding:72px 0 64px;
+    background:radial-gradient(1100px 480px at 50% -120px,#1b3a57 0%,var(--navy2) 46%,var(--navy) 100%)}
+  #snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.5}
+  .hero .wrap{position:relative;z-index:1}
+  .badge{width:min(430px,82vw);height:auto;filter:drop-shadow(0 12px 34px rgba(0,0,0,.55))}
+  h1{font-size:clamp(2.1rem,5.6vw,3.6rem);line-height:1.06;font-weight:900;letter-spacing:-.015em;margin:34px auto 0;max-width:16em}
+  h1 .o{color:var(--orange)}
+  .sub{color:var(--muted);font-size:clamp(1.02rem,2.2vw,1.22rem);max-width:37em;margin:20px auto 0}
+  .signup{margin:34px auto 0;max-width:520px}
+  .signup form{display:flex;gap:10px}
+  .signup input{flex:1;min-width:0;padding:15px 17px;font-size:1rem;color:var(--ink);
+    background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;outline:none}
+  .signup input::placeholder{color:#7d93a7}
+  .signup input:focus{border-color:var(--orange)}
+  .signup button{padding:15px 24px;font-size:1rem;font-weight:800;color:#16100a;border:0;border-radius:12px;
+    background:linear-gradient(180deg,var(--orange2),var(--orange));cursor:pointer;white-space:nowrap}
+  .signup button:hover{filter:brightness(1.07)}
+  .fineprint{color:#71879a;font-size:.85rem;margin-top:12px}
+  .msg{display:none;margin:16px auto 0;max-width:520px;padding:13px 16px;border-radius:12px;font-weight:600}
+  .msg.ok{background:rgba(64,190,110,.14);border:1px solid rgba(64,190,110,.45);color:#9fe8bb}
+  .msg.err{background:rgba(220,70,60,.12);border:1px solid rgba(220,70,60,.45);color:#ffb3ab}
+  .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:13px 0;text-align:center;color:var(--muted);font-weight:700;letter-spacing:.14em;
+    font-size:.8rem;text-transform:uppercase}
+  .ticker b{color:var(--ink)} .ticker span{margin:0 14px;color:var(--orange)}
+  section{padding:66px 0}
+  .kicker{color:var(--orange);font-weight:800;letter-spacing:.22em;font-size:.78rem;text-transform:uppercase;text-align:center}
+  h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:900;letter-spacing:-.01em;text-align:center;margin:12px auto 0;max-width:22em}
+  .halves{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:42px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 28px}
+  .card h3{font-size:1.28rem;font-weight:900;margin-bottom:6px}
+  .card h3 .o{color:var(--orange)}
+  .card p{color:var(--muted)}
+  .card ul{list-style:none;margin-top:16px}
+  .card li{padding:9px 0 9px 24px;position:relative;border-top:1px solid var(--line);color:#c9d6e0}
+  .card li::before{content:"";position:absolute;left:2px;top:17px;width:8px;height:8px;border-radius:2px;background:var(--orange)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+  .step .n{font-size:2rem;font-weight:900;color:var(--orange);line-height:1}
+  .step h3{font-size:1.08rem;font-weight:800;margin:12px 0 6px}
+  .step p{color:var(--muted);font-size:.97rem}
+  .launch{background:linear-gradient(180deg,var(--navy2),var(--navy));border-top:1px solid var(--line);text-align:center}
+  .platforms{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  .plat{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;
+    padding:10px 22px;font-weight:800;letter-spacing:.04em}
+  .plat b{color:var(--orange)}
+  .crossbuy{color:var(--muted);max-width:38em;margin:22px auto 0}
+  .crossbuy b{color:var(--ink)}
+  footer.site{border-top:1px solid var(--line);padding:30px 0 40px;text-align:center;color:#71879a;font-size:.9rem}
+  footer.site a{color:var(--muted)}
+  @media (max-width:760px){
+    .halves,.steps{grid-template-columns:1fr}
+    .signup form{flex-direction:column}
+    .hero{padding:52px 0 48px}
+  }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a href="/"><img src="assets/badge.png" alt="North American Plow"></a>
-    <nav>
-      <a href="#game">The Game</a>
-      <a href="#shots">Gameplay</a>
-      <a href="#launch">Launch</a>
-      <a href="/press/">Press Kit</a>
-    </nav>
+
+<header class="hero">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <img class="badge" src="assets/badge.png" alt="North American Plow logo" width="860" height="435">
+    <h1>Run a snow plowing company.<br><span class="o">Before the town wakes up.</span></h1>
+    <p class="sub">A VR career sim set in a rural Midwest town. In VR, every lever, shifter, and blade
+    control is a real control you work by hand. Take the jobs, run your routes against the clock —
+    and be done before morning.</p>
+
+    <div class="signup" id="launch">
+      <form method="post" action="https://naplow-subscribe.cofysmc.workers.dev/subscribe">
+        <input type="email" name="email" required maxlength="254" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+        <button type="submit">Join the list</button>
+      </form>
+      <p class="fineprint">Launch news and a release-day email. Nothing else, no spam, unsubscribe anytime.</p>
+      <p class="msg ok" id="msg-ok">You're on the list. See you out there.</p>
+      <p class="msg err" id="msg-err">That email doesn't look right — check it and try again.</p>
+    </div>
   </div>
 </header>
 
-<div class="hero">
+<div class="ticker"><div class="wrap"><b>Hands-only in VR</b><span>•</span><b>Up to 4-player co-op</b><span>•</span><b>Meta Quest + PC</b><span>•</span><b>Coming 2027</b></div></div>
+
+<section>
   <div class="wrap">
-    <img class="badge" src="assets/badge.png" alt="North American Plow">
-    <h1>Run a snow plowing company in a rural Midwest town.</h1>
-    <p class="sub">By yourself or with friends. Sell and work seasonal contracts, buy better equipment, and hire new employees to work your routes.</p>
-    <div class="cta">
-      <a class="btn" href="#launch">Get the launch email</a>
-      <a class="btn ghost" href="#trailer">Watch the trailer</a>
+    <p class="kicker">The game</p>
+    <h2>Two jobs. The truck, and the company that owns it.</h2>
+    <div class="halves">
+      <div class="card">
+        <h3>The <span class="o">Cab</span></h3>
+        <p>An old pickup, worked the way the real thing is worked.</p>
+        <ul>
+          <li>Every control where your hand expects it — shifter, blade, spreader</li>
+          <li>Snow that behaves like snow: moved, piled, and left where you put it</li>
+          <li>Night work, in real storms</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>The <span class="o">Company</span></h3>
+        <p>Contracts, deadlines, and a town with a memory.</p>
+        <ul>
+          <li>Take the jobs, build the routes, grow the outfit</li>
+          <li>Miss your marks, and there's always a rival ready to take the work</li>
+          <li>A reputation earned one storm at a time</li>
+        </ul>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
-<section id="trailer" style="padding-top:34px"><div class="wrap">
-  <div class="video">
-    <video controls preload="none" poster="assets/trailer-poster.jpg">
-      <source src="assets/trailer.mp4" type="video/mp4">
-    </video>
-  </div>
-</div></section>
-
-<section id="game"><div class="wrap">
-  <div class="split">
-    <img src="assets/art-cab.jpg" alt="From the driver's seat at night, hands on the wheel and shifter">
-    <div>
-      <h2>No controllers. Just your hands.</h2>
-      <p class="lede">Every control in the truck is a real control. Grab the wheel, work the throttle and brake levers, shift, run the plow stick, tap the GPS. If your hand can reach it, it works — and if you don't work it, the truck doesn't move.</p>
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">How it goes</p>
+    <h2>Snow falls. The clock starts.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>The snow falls</h3>
+        <p>Overnight, and it doesn't ask permission. Your town is buried by the time anyone else is awake.</p></div>
+      <div class="step"><div class="n">2</div><h3>You run your routes</h3>
+        <p>Your customers, your order, your call — against the clock, in the dark, in the storm.</p></div>
+      <div class="step"><div class="n">3</div><h3>The town remembers</h3>
+        <p>Show up when it counts and you're the name they call. Don't, and they remember that too.</p></div>
     </div>
   </div>
-  <div class="grid">
-    <div class="card"><h3>The job</h3><p>You start with an old pickup, a plow, and a shovel. A foot of snow fell overnight, and every home on your route has to be clear by 7 AM. Businesses are due by opening. In a big storm, the whole town needs a first pass in 24 hours.</p></div>
-    <div class="card"><h3>Honest snow</h3><p>The blade only moves what's actually there, and it piles up where you push it. Windrow a driveway shut and you'll hear about it.</p></div>
-    <div class="card"><h3>Run the company</h3><p>Work out of your HQ desk: sign seasonal contracts, watch the money, buy trucks and equipment, hire drivers for your routes. Snowhawk Plowing is out there taking the jobs you don't.</p></div>
-    <div class="card"><h3>A town that remembers</h3><p>Late work costs you standing with customers — it never just ends your game. Seasons roll into years, and the big storms are the events everybody talks about.</p></div>
-    <div class="card"><h3>Co-op</h3><p>Up to four operators on one town. Split the routes, cover each other, get the town open together.</p></div>
-    <div class="card"><h3>Built by a plow driver</h3><p>I plowed snow for a living. Nobody ever made a game about it, so I did.</p></div>
-  </div>
-</div></section>
+</section>
 
-<section id="shots"><div class="wrap">
-  <h2>Gameplay</h2>
-  <div class="shots">
-    <figure><img src="assets/shot-cab-grade.jpg" alt="In the cab at night, GPS running" loading="lazy"><figcaption>In the cab — every control by hand</figcaption></figure>
-    <figure><img src="assets/shot-pass-grade.jpg" alt="Plow truck clearing a downtown street" loading="lazy"><figcaption>Downtown pass</figcaption></figure>
-    <figure><img src="assets/shot-night-grade.jpg" alt="Night plowing on a residential street" loading="lazy"><figcaption>Night work, residential route</figcaption></figure>
+<section class="launch">
+  <div class="wrap">
+    <p class="kicker">Launch</p>
+    <h2>Coming 2027</h2>
+    <div class="platforms">
+      <div class="plat">META <b>QUEST</b></div>
+      <div class="plat"><b>PC</b></div>
+    </div>
+    <p class="crossbuy"><b>Buy it once, own it everywhere.</b> If North American Plow comes to another
+    store later, everyone who bought it on any platform gets a key for the new one. Free.</p>
+    <div class="signup">
+      <form method="post" action="https://naplow-subscribe.cofysmc.workers.dev/subscribe">
+        <input type="email" name="email" required maxlength="254" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+        <button type="submit">Join the list</button>
+      </form>
+      <p class="fineprint">Be first to know when the store pages go live.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="launch"><div class="wrap">
-  <h2>Coming 2027 — Meta Quest and PC</h2>
-  <p class="lede">North American Plow is in development for Meta Quest and PC. Which PC store is still being decided — and here's the deal either way: buy it on any platform, and when it launches on a new store, your key there is free. One email when it launches, one when there's something worth showing you. No spam, no list-selling.</p>
-  <div class="signup">
-    <strong>Get the launch email</strong>
-    <form method="post" action="https://naplow-subscribe.cofysmc.workers.dev/subscribe">
-      <input type="email" name="email" required placeholder="you@example.com" autocomplete="email">
-      <button class="btn" type="submit">Notify me</button>
-    </form>
-    <p class="ok" id="ok" hidden>You're on the list. See you at 7 AM.</p>
-  </div>
-</div></section>
+<footer class="site">
+  <div class="wrap">© 2026 Cofy · <a href="/press/">Press</a></div>
+</footer>
 
-<footer><div class="wrap">
-  <span>North American Plow — a work sim about real work.</span>
-  <nav>
-    <a href="https://x.com/cofysx">X</a>
-    <a href="/press/">Press Kit</a>
-    <a href="mailto:cofysmc@gmail.com">Contact</a>
-  </nav>
-</div></footer>
 <script>
-if (new URLSearchParams(location.search).get('subscribed') === '1') {
-  document.getElementById('ok').hidden = false;
-  document.getElementById('launch').scrollIntoView();
-}
+  var q = new URLSearchParams(location.search);
+  if (q.get('subscribed') === '1') document.getElementById('msg-ok').style.display = 'block';
+  if (q.get('error') === '1') document.getElementById('msg-err').style.display = 'block';
+
+  // Light snowfall in the hero — decorative, respects reduced motion.
+  (function () {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c = document.getElementById('snow'), ctx = c.getContext('2d'), flakes = [], W, H;
+    function size() {
+      var r = c.parentElement.getBoundingClientRect();
+      W = c.width = r.width; H = c.height = r.height;
+      flakes = Array.from({ length: Math.min(90, W / 12) }, function () {
+        return { x: Math.random() * W, y: Math.random() * H, r: .8 + Math.random() * 1.9, s: .35 + Math.random() * .8, p: Math.random() * 6.28 };
+      });
+    }
+    size(); addEventListener('resize', size);
+    (function tick(t) {
+      ctx.clearRect(0, 0, W, H); ctx.fillStyle = 'rgba(232,238,244,.85)';
+      flakes.forEach(function (f) {
+        f.y += f.s; f.x += Math.sin(t / 1600 + f.p) * .35;
+        if (f.y > H) { f.y = -4; f.x = Math.random() * W; }
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 6.29); ctx.fill();
+      });
+      requestAnimationFrame(tick);
+    })(0);
+  })();
 </script>
 </body>
 </html>
