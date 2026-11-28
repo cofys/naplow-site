@@ -3,14 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>North American Plow — Run a snow plowing company.</title>
-<meta name="description" content="A VR snow plowing career sim set in a rural Midwest town. Run your routes against the clock, before the town wakes up. Coming 2027 to Meta Quest and PC.">
-<meta property="og:title" content="North American Plow">
-<meta property="og:description" content="Run a snow plowing company in a rural Midwest town — against the clock, before the town wakes up. Coming 2027 to Meta Quest and PC.">
+<title>North American Plow — VR Snow Plowing Company Simulator for Meta Quest &amp; PC</title>
+<meta name="description" content="North American Plow is a VR snow plowing career simulator for Meta Quest and PC. Run your own plowing company in a rural Midwest town: work every truck control by hand in VR, take contracts, run routes against the clock, and grow the business. Up to 4-player co-op. Coming 2027.">
+<link rel="canonical" href="https://naplow.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="North American Plow">
+<meta property="og:title" content="North American Plow — VR Snow Plowing Company Simulator">
+<meta property="og:description" content="Run your own snow plowing company in a rural Midwest town. Every control worked by hand in VR, contracts against the clock, up to 4-player co-op. Coming 2027 to Meta Quest and PC.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://naplow.com/">
+<meta property="og:image" content="https://naplow.com/assets/badge.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="North American Plow — VR Snow Plowing Company Simulator">
+<meta name="twitter:description" content="Run a snow plowing company in a rural Midwest town. Hands-only in VR, up to 4-player co-op. Coming 2027 to Meta Quest and PC.">
+<meta name="twitter:image" content="https://naplow.com/assets/badge.png">
 <meta name="theme-color" content="#0b1622">
 <link rel="icon" href="assets/badge.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "North American Plow",
+  "url": "https://naplow.com/",
+  "description": "A VR snow plowing career simulator. Run your own plowing company in a rural Midwest town: work every truck control by hand in VR, take contracts, run routes against the clock, and grow the business one storm at a time.",
+  "genre": ["Simulation", "Career simulator", "Driving"],
+  "gamePlatform": ["Meta Quest", "PC"],
+  "applicationCategory": "Game",
+  "operatingSystem": ["Meta Quest", "Windows"],
+  "playMode": ["SinglePlayer", "CoOp"],
+  "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+  "datePublished": "2027",
+  "publisher": { "@type": "Organization", "name": "Cofy", "url": "https://naplow.com/" },
+  "offers": { "@type": "Offer", "availability": "https://schema.org/PreOrder", "url": "https://naplow.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is North American Plow?",
+      "acceptedAnswer": { "@type": "Answer", "text": "North American Plow is a VR snow plowing career simulator. You run a small plowing company in a rural Midwest town: taking contracts, running routes against the clock during overnight storms, and growing the business over a career." } },
+    { "@type": "Question", "name": "What platforms is North American Plow on?",
+      "acceptedAnswer": { "@type": "Answer", "text": "North American Plow launches on Meta Quest and PC in 2027. Buy it once and own it everywhere: if it comes to another store later, buyers on any platform get a free key for the new store." } },
+    { "@type": "Question", "name": "How do you control the truck?",
+      "acceptedAnswer": { "@type": "Answer", "text": "In VR, every control is a real control worked by hand — the shifter, blade controls, and spreader are operated the way they are in an actual plow truck, using hand tracking rather than button prompts." } },
+    { "@type": "Question", "name": "Does North American Plow have multiplayer?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. North American Plow supports co-op for up to 4 players, so a crew can split routes and run a company together." } },
+    { "@type": "Question", "name": "When does North American Plow release?",
+      "acceptedAnswer": { "@type": "Answer", "text": "North American Plow is coming in 2027 for Meta Quest and PC. Join the email list at naplow.com for launch news and the release date announcement." } }
+  ]
+}
+</script>
 <style>
   :root{
     --navy:#0b1622; --navy2:#0e1e30; --ink:#e8eef4; --muted:#9db2c3;
@@ -31,7 +75,7 @@
   .badge{width:min(430px,82vw);height:auto;filter:drop-shadow(0 12px 34px rgba(0,0,0,.55))}
   h1{font-size:clamp(2.1rem,5.6vw,3.6rem);line-height:1.06;font-weight:900;letter-spacing:-.015em;margin:34px auto 0;max-width:16em}
   h1 .o{color:var(--orange)}
-  .sub{color:var(--muted);font-size:clamp(1.02rem,2.2vw,1.22rem);max-width:37em;margin:20px auto 0}
+  .sub{color:var(--muted);font-size:clamp(1.02rem,2.2vw,1.22rem);max-width:38em;margin:20px auto 0}
   .signup{margin:34px auto 0;max-width:520px}
   .signup form{display:flex;gap:10px}
   .signup input{flex:1;min-width:0;padding:15px 17px;font-size:1rem;color:var(--ink);
@@ -65,6 +109,13 @@
   .step .n{font-size:2rem;font-weight:900;color:var(--orange);line-height:1}
   .step h3{font-size:1.08rem;font-weight:800;margin:12px 0 6px}
   .step p{color:var(--muted);font-size:.97rem}
+  .faq{max-width:760px;margin:38px auto 0}
+  .faq details{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-top:12px;padding:4px 22px}
+  .faq summary{cursor:pointer;font-weight:800;padding:14px 0;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:right;color:var(--orange);font-weight:900}
+  .faq details[open ] summary::after{content:"–"}
+  .faq p{color:var(--muted);padding:0 0 16px}
   .launch{background:linear-gradient(180deg,var(--navy2),var(--navy));border-top:1px solid var(--line);text-align:center}
   .platforms{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
   .plat{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;
@@ -86,11 +137,11 @@
 <header class="hero">
   <canvas id="snow" aria-hidden="true"></canvas>
   <div class="wrap">
-    <img class="badge" src="assets/badge.png" alt="North American Plow logo" width="860" height="435">
-    <h1>Run a snow plowing company.<br><span class="o">Before the town wakes up.</span></h1>
-    <p class="sub">A VR career sim set in a rural Midwest town. In VR, every lever, shifter, and blade
-    control is a real control you work by hand. Take the jobs, run your routes against the clock —
-    and be done before morning.</p>
+    <img class="badge" src="assets/badge.png" alt="North American Plow — VR snow plowing company simulator logo" width="860" height="435">
+    <h1>Run a snow plowing company.<br><span class="o">Own the night shift.</span></h1>
+    <p class="sub">North American Plow is a VR career sim set in a rural Midwest town. In VR, every lever,
+    shifter, and blade control is a real control you work by hand. Take the contracts, run your routes
+    against the clock, and grow the company — one storm at a time.</p>
 
     <div class="signup" id="launch">
       <form method="post" action="https://naplow-subscribe.cofysmc.workers.dev/subscribe">
@@ -106,12 +157,13 @@
 
 <div class="ticker"><div class="wrap"><b>Hands-only in VR</b><span>•</span><b>Up to 4-player co-op</b><span>•</span><b>Meta Quest + PC</b><span>•</span><b>Coming 2027</b></div></div>
 
-<section>
+<main>
+<section aria-label="About the game">
   <div class="wrap">
     <p class="kicker">The game</p>
-    <h2>Two jobs. The truck, and the company that owns it.</h2>
+    <h2>Two jobs: the truck, and the company that owns it.</h2>
     <div class="halves">
-      <div class="card">
+      <article class="card">
         <h3>The <span class="o">Cab</span></h3>
         <p>An old pickup, worked the way the real thing is worked.</p>
         <ul>
@@ -119,8 +171,8 @@
           <li>Snow that behaves like snow: moved, piled, and left where you put it</li>
           <li>Night work, in real storms</li>
         </ul>
-      </div>
-      <div class="card">
+      </article>
+      <article class="card">
         <h3>The <span class="o">Company</span></h3>
         <p>Contracts, deadlines, and a town with a memory.</p>
         <ul>
@@ -128,18 +180,18 @@
           <li>Miss your marks, and there's always a rival ready to take the work</li>
           <li>A reputation earned one storm at a time</li>
         </ul>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section style="padding-top:0" aria-label="How it plays">
   <div class="wrap">
     <p class="kicker">How it goes</p>
     <h2>Snow falls. The clock starts.</h2>
     <div class="steps">
       <div class="step"><div class="n">1</div><h3>The snow falls</h3>
-        <p>Overnight, and it doesn't ask permission. Your town is buried by the time anyone else is awake.</p></div>
+        <p>Overnight, and it doesn't ask permission. The town is buried before anyone else is up.</p></div>
       <div class="step"><div class="n">2</div><h3>You run your routes</h3>
         <p>Your customers, your order, your call — against the clock, in the dark, in the storm.</p></div>
       <div class="step"><div class="n">3</div><h3>The town remembers</h3>
@@ -148,7 +200,26 @@
   </div>
 </section>
 
-<section class="launch">
+<section style="padding-top:0" aria-label="Frequently asked questions">
+  <div class="wrap">
+    <p class="kicker">Questions</p>
+    <h2>What people ask</h2>
+    <div class="faq">
+      <details><summary>What is North American Plow?</summary>
+        <p>A VR snow plowing career simulator. You run a small plowing company in a rural Midwest town: taking contracts, running routes against the clock during overnight storms, and growing the business over a career.</p></details>
+      <details><summary>What platforms is it on?</summary>
+        <p>Meta Quest and PC, launching in 2027. Buy it once and own it everywhere: if it comes to another store later, buyers on any platform get a free key for the new store.</p></details>
+      <details><summary>How do you control the truck?</summary>
+        <p>In VR, every control is a real control worked by hand — the shifter, blade controls, and spreader are operated the way they are in an actual plow truck, using hand tracking rather than button prompts.</p></details>
+      <details><summary>Does it have multiplayer?</summary>
+        <p>Yes — co-op for up to 4 players, so a crew can split routes and run a company together.</p></details>
+      <details><summary>When does it release?</summary>
+        <p>Coming in 2027 for Meta Quest and PC. Join the email list and you'll get the release date the day it's announced.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="launch" aria-label="Launch">
   <div class="wrap">
     <p class="kicker">Launch</p>
     <h2>Coming 2027</h2>
@@ -167,6 +238,7 @@
     </div>
   </div>
 </section>
+</main>
 
 <footer class="site">
   <div class="wrap">© 2026 Cofy · <a href="/press/">Press</a></div>

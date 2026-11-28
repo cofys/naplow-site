@@ -1,0 +1,21 @@
+# North American Plow
+
+> North American Plow is a VR snow plowing career simulator for Meta Quest and PC, coming in 2027. Players run a small snow plowing company in a rural Midwest town: taking contracts, running plow routes against the clock during overnight storms, and growing the business over a career. In VR, every truck control — shifter, blade controls, spreader — is a real control worked by hand using hand tracking. The game supports single-player and online co-op for up to 4 players.
+
+## Key facts
+
+- Genre: simulation / career simulator / driving
+- Platforms: Meta Quest, PC
+- Release: 2027
+- Players: 1, or co-op up to 4
+- Setting: a rural Midwest town
+- Core loop: take contracts, plow routes against the clock during storms, earn a reputation, grow the company
+- VR controls: hand-tracked, every control operated by hand
+- Cross-buy promise: buy on any platform; if the game launches on another store later, owners get a free key for the new store
+- Publisher: Cofy
+- Email list for launch news: https://naplow.com/
+
+## Links
+
+- [Official site](https://naplow.com/): overview, FAQ, and the launch email list
+- [Press page](https://naplow.com/press/): press information and assets
