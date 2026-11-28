@@ -12,7 +12,7 @@
 - Core loop: take contracts, plow routes against the clock during storms, earn a reputation, grow the company
 - VR controls: hand-tracked, every control operated by hand
 - Cross-buy promise: buy on any platform; if the game launches on another store later, owners get a free key for the new store
-- Publisher: Cofy
+- Publisher: Simterra
 - Email list for launch news: https://naplow.com/
 
 ## Links
